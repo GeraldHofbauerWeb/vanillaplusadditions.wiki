@@ -44,7 +44,7 @@
 * [Dispenser Bucket Guard](Dispenser-Bucket-Guard)
 * [Flying Fish](Flying-Fish)
 * [Free Anvil Repair](Free-Anvil-Repair)
-* [Mo Arrows](Mo-Arrows)
+* [Mo' Arrows](Mo-Arrows)
 * [Pathfinder Quills](Pathfinder-Quills)
 * [Stackables](Stackables)
 * [Tipped Arrows from Potions](Tipped-Arrows-from-Potions)
@@ -73,7 +73,7 @@
 **🔌 Integrations & Utility**
 
 * [BlueMap Signs](BlueMap-Signs)
-* [Freecam Sub Level Noclip](Freecam-Sub-Level-Noclip)
+* [Freecam Sub-Level Noclip](Freecam-Sub-Level-Noclip)
 * [Texture Kill](Texture-Kill)
 
 **For contributors**

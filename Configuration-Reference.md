@@ -1,6 +1,6 @@
 # Configuration Reference
 
-Every setting of every module — 236 module-specific keys across 48 modules,
+Every setting of every module — 242 module-specific keys across 50 modules,
 generated from the source. For what the file is and where it lives, see the
 [Configuration Guide](Configuration-Guide).
 
@@ -154,6 +154,26 @@ Mobs use a passage whose wall, ceiling or floor is lined with Create Copycat Pan
 | `floor_panels_walkable` | boolean | `true` | — | Treats a floor panel (FACING=UP) resting on something solid as walkable ground instead of a wall, fixing passages only one block high, while a floor panel with air below stays as it is so mobs keep crossing free-standing panel bridges. |
 | `water_pathfinding` | boolean | `true` | — | Lets waterlogged panels and steps count as water for swimming mobs, like vanilla slabs do, where Create blocks them outright. |
 
+## `create_redstone_link_rebinder` — Create Redstone Link Rebinder
+
+Redstone Links that quietly stopped reaching their receivers after a chunk reload are found and reconnected, so buttons and levers on a frequency keep working instead of needing the transmitter block replaced by hand. · [full page](Create-Redstone-Link-Rebinder)
+
+| Key | Type | Default | Range | Effect |
+|---|---|---|---|---|
+| `auto_rebind_during_sweep` | boolean | `true` | — | Whether the periodic sweep may re-register missing links. This is the one that does the work in practice - turning it off effectively disables the module's automatic repair. |
+| `auto_rebind_on_chunk_load` | boolean | `true` | — | Whether the post-load check may re-register a missing link itself. Turning it off leaves only /vparelink. |
+| `check_interval_ticks` | integer | `100` | 20-1200 | How often all tracked links are swept. Only remembered positions in loaded chunks are read - never a world scan. This is the value that matters: every one of the ten links repaired after the cold load was found here. Lowering it shortens how long a door stays dead; raising it costs only reaction time. |
+| `post_load_delay_ticks` | integer | `20` | 0-600 | Ticks between a chunk with redstone links loading and the targeted check of those links. This is the early net, for links that never register at all. Measured on games2 on 2026-09-23: after a cold load ten links were missing from their network and NOT ONE was caught here - at 20 ticks they all still looked correct and dropped out afterwards. Do not tune this hoping to catch that case; the sweep does. |
+
+## `create_stock_link_keepalive` — Create Stock Link Keepalive
+
+Factory Gauges stop ordering a fresh batch of something the vault is already full of every time the area loads, because they are held back for a moment until the logistics network has reported what is actually in storage. · [full page](Create-Stock-Link-Keepalive)
+
+| Key | Type | Default | Range | Effect |
+|---|---|---|---|---|
+| `grace_ticks` | integer | `60` | 0-600 | How long factory panels are kept from placing orders after their chunk loads. The blind window measured on the live server is about 20 ticks; 60 covers it with room to spare. A larger value delays a genuinely needed order by that much (plus up to one Create factoryGaugeTimer interval) after a chunk load, and nothing else. |
+| `hold_on_chunk_load` | boolean | `true` | — | Whether the panels are held at all. This is the module's only effect; the key exists so the behaviour can be compared without editing the module list. |
+
 ## `create_water_wheel_unstucker` — Create Water Wheel Unstucker
 
 Create water wheels that quietly stopped turning after their chunk was unloaded and reloaded get spotted and started again - automatically only where the repair is provably harmless (Create's own stress bookkeeping), and on demand with /vpaunstuck. · [full page](Create-Water-Wheel-Unstucker)
@@ -288,7 +308,7 @@ Inside Witch Villas, part of the mob spawning is taken over: spawns are swapped 
 | `cave_material_threshold` | int | `8` | 1 ~ 128 | Minimum number of cave-like blocks near a position to treat it as a likely cave. A structure-material hit at or above structure_material_threshold always wins over this. |
 | `direct_spawn_attempt_chance` | double | `35.0` | 0.0 ~ 100.0 | Chance per interval to attempt a direct haunted spawn for a player standing in a haunted area. |
 | `direct_spawn_candidate_samples` | int | `10` | 1 ~ 64 | How many cached spawn spots are sampled when picking a direct haunted spawn (at most one spawn per attempt). |
-| `direct_spawn_interval_ticks` | int | `40` | 20 ~ 1200 | Tick interval between direct spawn attempts (20 ticks = 1 second). Checked as player.tickCount % interval == 0, and the player tick handler itself only runs every 20 ticks, so values that are not multiples of 20 effectively never fire. |
+| `direct_spawn_interval_ticks` | int | `40` | 20 ~ 1200 | Tick interval between direct spawn attempts (20 ticks = 1 second). Values below 20 are clamped to 20 (`Math.max(20, ...)`, HauntedHouseModule.java:928). Two gates intersect rather than cancel: the player tick handler runs only on multiples of 20 (:1213) and the attempt additionally requires `tickCount % interval == 0` (:929), so attempts land on the multiples of lcm(20, interval) - with 30 that is every 60 ticks. No value silently stops the spawner. |
 | `direct_spawn_max_player_distance` | int | `36` | 4 ~ 128 | Maximum distance to the player for direct haunted spawns (forced to at least min + 2). |
 | `direct_spawn_min_player_distance` | int | `8` | 0 ~ 64 | Minimum distance to the player for direct haunted spawns. |
 | `direct_spawn_replacement_chance` | double | `85.0` | 0.0 ~ 100.0 | Chance that a direct haunted spawn becomes the configured replacement entity (invisible) instead of a plain, fully visible witch. |
@@ -326,7 +346,7 @@ In the End, every enderman within 16 blocks attacks you on its own without havin
 | Key | Type | Default | Range | Effect |
 |---|---|---|---|---|
 | `anger_duration` | int | `600 (DEFAULT_ANGER_DURATION)` | -1 ~ 2147483647 (INDEFINITE_ANGER ~ Integer.MAX_VALUE) | How long endermen stay angry in ticks (-1 for indefinite, applied as Integer.MAX_VALUE ticks), refreshed every second while a player stays within detection_range. |
-| `debug_teleport_tracking` | boolean | `false` | — | Diagnostics: logs every player teleport together with up to 14 caller frames (VPA's own frames filtered out), which identifies the mod/feature that moved the player. Fires even while the module is disabled. |
+| `debug_teleport_tracking` | boolean | `false` | — | Diagnostics: logs every player teleport together with up to 14 caller frames (VPA's own frames filtered out), which identifies the mod/feature that moved the player. `logPlayerTeleport` checks only the config flag, not `isModuleEnabled()` (HostileEndermenModule.java:123), so it keeps logging after a runtime `/vpa module disable hostile_endermen`. A module disabled at startup is a different case: `ModuleManager.initializeModules` initialises enabled modules only (ModuleManager.java:104-106), so `instance` is never set and the hook returns immediately. |
 | `detection_range` | int | `16 (DEFAULT_DETECTION_RANGE)` | 1 ~ 128 | Range in blocks in which endermen in the End automatically become hostile, and beyond which they calm down again; the hard ceiling is the vanilla enderman follow range of 64, so larger values are capped by vanilla targeting anyway. |
 | `respect_carved_pumpkin` | boolean | `true` | — | Keeps the vanilla carved pumpkin protection: players wearing a carved pumpkin (or a modded ender mask) are not attacked automatically; checked via NeoForge's CommonHooks.shouldSuppressEnderManAnger, so EnderManAngerEvent cancels also count. |
 | `suppress_anticheese_teleport` | boolean | `true` | — | EnhancedAI compat: stops its "Teleport anti-cheese" goal from dragging players over to an enderman in the End as long as the player has not hit that enderman back (5 s window); no effect without EnhancedAI installed. |
@@ -340,7 +360,7 @@ Zombified piglins come after you unprovoked - the module pins a grudge on them t
 |---|---|---|---|---|
 | `anger_duration` | int | `200` | -1 ~ 2147483647 (Integer.MAX_VALUE) | Config comment: "How long zombified piglins stay angry in ticks (-1 for indefinite)". Effectively a two-state switch, NOT a duration. Any value >= 0 is written at HostileZombifiedPiglinsModule.java:146 and then immediately overwritten at L149 by startPersistentAngerTimer(), which in vanilla 1.21.1 rolls a fresh random 400-780 ticks (ZombifiedPiglin.java:176-177) - so 200 behaves exactly like 5 or like 2000000000. Only -1 is observably different, and it works through a separate path: maintainHostility re-sets the timer to Integer.MAX_VALUE once per second while a player is in range (L244-248). In all cases the anger is zeroed the moment no eligible player is inside detection_range. |
 | `detection_range` | int | `32` | 1 ~ 128 | Config comment: "Range in blocks to detect players and become hostile". Radius of the axis-aligned box (getBoundingBox().inflate(range), HostileZombifiedPiglinsModule.java:164-166) in which the module looks for a player to pin the piglin's grudge on, and outside of which it wipes that grudge again. It is NOT attack range: the actual chase is vanilla's NearestAttackableTargetGoal, capped at the FOLLOW_RANGE attribute (35 blocks for a zombified piglin) and requiring line of sight, so values above ~35 only extend the zone in which a grudge is kept alive, not the distance from which piglins come at you. Creative and spectator players are never detected. |
-| `target_switch_threshold` | double | `5.0` | 0.0 ~ 1.7976931348623157E308 (Double.MAX_VALUE) | Config comment: "Time in seconds before a zombified piglin can switch to a new nearest player target". Seconds of WALL-CLOCK time (System.currentTimeMillis(), converted to ms by getTargetSwitchThresholdValue(true)) that the current grudge must have been held before the module will re-point it at a different player - so it is unaffected by TPS, lag or a paused single-player world. The "new nearest player" it switches to is really just the first player the level query returns (the list is never sorted), and on an actual switch the timestamp is not reset, so the new target starts out already past its threshold and only settles one second later. |
+| `target_switch_threshold` | double | `5.0` | 0.0 ~ 1.7976931348623157E308 (Double.MAX_VALUE) | Config comment: "Time in seconds before a zombified piglin can switch to a new nearest player target". Wall-clock seconds (`System.currentTimeMillis()`, converted to ms by `getTargetSwitchThresholdValue(true)`), so it is unaffected by TPS, lag or a paused single-player world. It does NOT measure how long the grudge has been held: the holder's timestamp is refreshed on every once-per-second pass in which it is still first in the query (HostileZombifiedPiglinsModule.java:213-218), so the clock only starts running once somebody else takes the front of the list. An old grudge is therefore no easier to displace than a fresh one. The "nearest" player is simply the first the level query returns - the list is never sorted - and on an actual switch the timestamp is not carried over fresh (:200-212), so the new holder settles only on the following pass. |
 
 ## `idle_gamerules` — Idle Gamerule Pause
 

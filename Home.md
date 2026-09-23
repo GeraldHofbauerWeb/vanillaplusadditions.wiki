@@ -49,7 +49,7 @@ optional and the module degrades gracefully without it.
 | **Wolf Mount**<br><sub>`wolf_mount`</sub> | [Docs](Wolf-Mount) | [`vpa_wolf_mount.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_wolf_mount.jar) | —<br><sub>better with: Grim Kingdoms: structures & ruins, Creeper Overhaul</sub> |
 | **👹 Mobs & Spawning** | | | |
 | **Better Mobs**<br><sub>`better_mobs`</sub> | [Docs](Better-Mobs) | [`vpa_better_mobs.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_better_mobs.jar) | — |
-| **Enhanced AI Leader Loot**<br><sub>`enhanced_ai_leader_loot`</sub> | [Docs](Enhanced-AI-Leader-Loot) | *bundle only* | **[Enhanced AI](https://modrinth.com/mod/enhanced-ai)** |
+| **Enhanced AI Leader Loot**<br><sub>`enhanced_ai_leader_loot`</sub> | [Docs](Enhanced-AI-Leader-Loot) | [`vpa_enhanced_ai_leader_loot.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_enhanced_ai_leader_loot.jar) | **[Enhanced AI](https://modrinth.com/mod/enhanced-ai)** |
 | **Haunted House**<br><sub>`haunted_house`</sub> | [Docs](Haunted-House) | [`vpa_haunted_house.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_haunted_house.jar) | **[Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns)**<br><sub>better with: [Alex's Mobs](https://modrinth.com/mod/alexs-mobs), nova_structures</sub> |
 | **Hostile Endermen**<br><sub>`hostile_endermen`</sub> | [Docs](Hostile-Endermen) | [`vpa_hostile_endermen.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_hostile_endermen.jar) | —<br><sub>better with: [Enderman Overhaul](https://modrinth.com/mod/enderman-overhaul), [Enhanced AI](https://modrinth.com/mod/enhanced-ai)</sub> |
 | **Hostile Zombified Piglins**<br><sub>`hostile_zombified_piglins`</sub> | [Docs](Hostile-Zombified-Piglins) | [`vpa_hostile_zombified_piglins.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_hostile_zombified_piglins.jar) | — |
@@ -62,7 +62,7 @@ optional and the module degrades gracefully without it.
 | **Create Water Wheel Unstucker**<br><sub>`create_water_wheel_unstucker`</sub> | [Docs](Create-Water-Wheel-Unstucker) | [`vpa_create_water_wheel_unstucker.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_create_water_wheel_unstucker.jar) | **[Create](https://modrinth.com/mod/create)** 6.0+ |
 | **End Conduit**<br><sub>`end_conduit`</sub> | [Docs](End-Conduit) | [`vpa_end_conduit.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_end_conduit.jar) | — |
 | **Minecart Chunk Loading**<br><sub>`minecart_chunk_loading`</sub> | [Docs](Minecart-Chunk-Loading) | [`vpa_minecart_chunk_loading.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_minecart_chunk_loading.jar)<br><sub>+ `vpa_debug_overlay`</sub> | —<br><sub>better with: [Create](https://modrinth.com/mod/create), [Create Aeronautics](https://modrinth.com/mod/create-aeronautics)</sub> |
-| **Mob Cart Loader**<br><sub>`mob_cart_loader`</sub> | [Docs](Mob-Cart-Loader) | *bundle only* | —<br><sub>better with: [Create](https://modrinth.com/mod/create), [Create Aeronautics](https://modrinth.com/mod/create-aeronautics)</sub> |
+| **Mob Cart Loader**<br><sub>`mob_cart_loader`</sub> | [Docs](Mob-Cart-Loader) | [`vpa_mob_cart_loader.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_mob_cart_loader.jar) | —<br><sub>better with: [Create](https://modrinth.com/mod/create), [Create Aeronautics](https://modrinth.com/mod/create-aeronautics)</sub> |
 | **Stationary Chunk Loader**<br><sub>`stationary_chunk_loader`</sub> | [Docs](Stationary-Chunk-Loader) | [`vpa_stationary_chunk_loader.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_stationary_chunk_loader.jar)<br><sub>+ `vpa_debug_overlay`</sub> | —<br><sub>better with: [Create](https://modrinth.com/mod/create), [Create Aeronautics](https://modrinth.com/mod/create-aeronautics)</sub> |
 | **Train Chunk Loading**<br><sub>`train_chunk_loading`</sub> | [Docs](Train-Chunk-Loading) | [`vpa_train_chunk_loading.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_train_chunk_loading.jar)<br><sub>+ `vpa_debug_overlay`</sub> | **[Create](https://modrinth.com/mod/create)** 6.0+ |
 | **🛠️ Items & Crafting** | | | |
@@ -72,10 +72,10 @@ optional and the module degrades gracefully without it.
 | **Flying Fish**<br><sub>`flying_fish`</sub> | [Docs](Flying-Fish) | [`vpa_flying_fish.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_flying_fish.jar) | — |
 | **Free Anvil Repair**<br><sub>`free_anvil_repair`</sub> | [Docs](Free-Anvil-Repair) | [`vpa_free_anvil_repair.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_free_anvil_repair.jar) | —<br><sub>better with: [JEI](https://modrinth.com/mod/jei), [Create](https://modrinth.com/mod/create), [Quark](https://modrinth.com/mod/quark)</sub> |
 | **Mo' Arrows**<br><sub>`mo_arrows`</sub> | [Docs](Mo-Arrows) | [`vpa_mo_arrows.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_mo_arrows.jar) | — |
-| **Pathfinder Quills**<br><sub>`pathfinder_quills`</sub> | [Docs](Pathfinder-Quills) | *bundle only* | **[Quark](https://modrinth.com/mod/quark)** 4.1-482+ |
+| **Pathfinder Quills**<br><sub>`pathfinder_quills`</sub> | [Docs](Pathfinder-Quills) | [`vpa_pathfinder_quills.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_pathfinder_quills.jar) | **[Quark](https://modrinth.com/mod/quark)** 4.1-482+ |
 | **Stackables**<br><sub>`stackables`</sub> | [Docs](Stackables) | [`vpa_stackables.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_stackables.jar) | —<br><sub>better with: [Tough As Nails](https://modrinth.com/mod/tough-as-nails), [Create](https://modrinth.com/mod/create)</sub> |
-| **Tipped Arrows from Potions**<br><sub>`tipped_arrows`</sub> | [Docs](Tipped-Arrows-from-Potions) | *bundle only* | —<br><sub>better with: [JEI](https://modrinth.com/mod/jei)</sub> |
-| **Waystone Amethyst Repair**<br><sub>`waystone_amethyst_repair`</sub> | [Docs](Waystone-Amethyst-Repair) | *bundle only* | —<br><sub>better with: [Waystones](https://modrinth.com/mod/waystones)</sub> |
+| **Tipped Arrows from Potions**<br><sub>`tipped_arrows`</sub> | [Docs](Tipped-Arrows-from-Potions) | [`vpa_tipped_arrows.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_tipped_arrows.jar) | —<br><sub>better with: [JEI](https://modrinth.com/mod/jei)</sub> |
+| **Waystone Amethyst Repair**<br><sub>`waystone_amethyst_repair`</sub> | [Docs](Waystone-Amethyst-Repair) | [`vpa_waystone_amethyst_repair.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_waystone_amethyst_repair.jar) | —<br><sub>better with: [Waystones](https://modrinth.com/mod/waystones)</sub> |
 | **🌍 World & Environment** | | | |
 | **Chunk Reset Command**<br><sub>`chunk_reset`</sub> | [Docs](Chunk-Reset-Command) | [`vpa_chunk_reset.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_chunk_reset.jar) | — |
 | **End Oxygen**<br><sub>`end_oxygen`</sub> | [Docs](End-Oxygen) | [`vpa_end_oxygen.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_end_oxygen.jar) | —<br><sub>better with: [Create](https://modrinth.com/mod/create)</sub> |
@@ -91,7 +91,7 @@ optional and the module degrades gracefully without it.
 | **Mob Spawn Overlay**<br><sub>`mob_spawn_overlay`</sub> | [Docs](Mob-Spawn-Overlay) | [`vpa_mob_spawn_overlay.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_mob_spawn_overlay.jar) | — |
 | **VPA Options**<br><sub>`options`</sub> | [Docs](VPA-Options) | [`vpa_options.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_options.jar) | — |
 | **Overpacked Extensions**<br><sub>`overpacked_extensions`</sub> | [Docs](Overpacked-Extensions) | [`vpa_overpacked_extensions.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_overpacked_extensions.jar) | —<br><sub>better with: [Overpacked](https://modrinth.com/mod/overpacked), [Curios API](https://modrinth.com/mod/curios), [Quark](https://modrinth.com/mod/quark)</sub> |
-| **Static FOV**<br><sub>`static_fov`</sub> | [Docs](Static-FOV) | *bundle only* | — |
+| **Static FOV**<br><sub>`static_fov`</sub> | [Docs](Static-FOV) | [`vpa_static_fov.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_static_fov.jar) | — |
 | **🔌 Integrations & Utility** | | | |
 | **BlueMap Signs**<br><sub>`bluemap_signs`</sub> | [Docs](BlueMap-Signs) | [`vpa_bluemap_signs.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_bluemap_signs.jar) | —<br><sub>better with: [BlueMap](https://modrinth.com/plugin/bluemap)</sub> |
 | **Freecam Sub-Level Noclip**<br><sub>`freecam_sublevel_noclip`</sub> | [Docs](Freecam-Sub-Level-Noclip) | [`vpa_freecam_sublevel_noclip.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_freecam_sublevel_noclip.jar) | —<br><sub>better with: freecam, [Sable](https://modrinth.com/mod/sable)</sub> |
@@ -155,8 +155,9 @@ its UUID, so nothing is duplicated and nothing is lost.</td>
 <tr>
 <td width="110" align="center"><img src="img/items/chunk_loader_track.png" width="88"></td>
 <td><b><a href="Train-Chunk-Loading">Chunk loading that follows you</a></b><br>
-A rail, a Create track and a standing anchor block, each keeping a rolling window of chunks loaded
-so the cart, the train or the contraption keeps running when nobody is watching.</td>
+A rail and a Create track that carry a rolling window of loaded chunks with the cart or the train,
+plus a standing anchor block that holds a fixed square around itself — so what you left running
+keeps running when nobody is watching.</td>
 </tr>
 <tr>
 <td width="110" align="center"><img src="img/items/flying_fish.png" width="88"></td>

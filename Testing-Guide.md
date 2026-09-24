@@ -63,4 +63,4 @@ See [test-client/README.md](https://github.com/GeraldHofbauerWeb/vanillaplusaddi
 - Check for atmospheric fog effects inside the structure.
 
 ## Debug Logging
-Enable debug logging in `vanillaplusadditions-server.toml` to get detailed information about module behavior. See [Debug Logging Guide](Debug-Logging-Configuration) for details.
+Enable debug logging in `vanillaplusadditions-common.toml` to get detailed information about module behavior. See [Debug Logging Guide](Debug-Logging-Configuration) for details.

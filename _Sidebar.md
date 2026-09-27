@@ -46,6 +46,7 @@
 * [Free Anvil Repair](Free-Anvil-Repair)
 * [Mo' Arrows](Mo-Arrows)
 * [Pathfinder Quills](Pathfinder-Quills)
+* [Special Gemstones](Special-Gemstones)
 * [Stackables](Stackables)
 * [Tipped Arrows from Potions](Tipped-Arrows-from-Potions)
 * [Waystone Amethyst Repair](Waystone-Amethyst-Repair)

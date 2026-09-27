@@ -75,6 +75,7 @@
 
 * [BlueMap Signs](BlueMap-Signs)
 * [Freecam Sub-Level Noclip](Freecam-Sub-Level-Noclip)
+* [Quark Fresh Animations](Quark-Fresh-Animations)
 * [Texture Kill](Texture-Kill)
 
 **For contributors**

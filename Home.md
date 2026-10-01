@@ -4,12 +4,12 @@
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-brightgreen)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1-orange)](https://neoforged.net/)
-[![Modules](https://img.shields.io/badge/modules-53-blue)](#-modules)
+[![Modules](https://img.shields.io/badge/modules-56-blue)](#-modules)
 [![Release](https://img.shields.io/github/v/release/GeraldHofbauerWeb/vanillaplusadditions?include_prereleases&label=release)](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest)
 [![Code Quality](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/actions/workflows/code-quality.yml/badge.svg)](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/actions/workflows/code-quality.yml)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
-**53 small fixes and additions that keep Minecraft feeling like Minecraft.** Nothing here adds a
+**56 small fixes and additions that keep Minecraft feeling like Minecraft.** Nothing here adds a
 new dimension or a tech tree. Each module scratches one itch — a compass that stops forgetting its
 lodestone, cats that actually guard your base, a rail that keeps the chunks loaded while your
 minecart is somewhere else.
@@ -55,10 +55,13 @@ optional and the module degrades gracefully without it.
 | **Hostile Zombified Piglins**<br><sub>`hostile_zombified_piglins`</sub> | [Docs](Hostile-Zombified-Piglins) | [`vpa_hostile_zombified_piglins.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_hostile_zombified_piglins.jar) | — |
 | **Mob Drops**<br><sub>`mob_drops`</sub> | [Docs](Mob-Drops) | [`vpa_mob_drops.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_mob_drops.jar) | — |
 | **Mob Glow Command**<br><sub>`mob_glow`</sub> | [Docs](Mob-Glow-Command) | [`vpa_mob_glow.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_mob_glow.jar) | — |
+| **Trial Spawner Glow**<br><sub>`trial_spawner_glow`</sub> | [Docs](Trial-Spawner-Glow) | [`vpa_trial_spawner_glow.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_trial_spawner_glow.jar) | — |
 | **Wither Skeleton Enforcer**<br><sub>`wither_skeleton`</sub> | [Docs](Wither-Skeleton-Enforcer) | [`vpa_wither_skeleton.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_wither_skeleton.jar) | —<br><sub>better with: [YUNG's Better Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses)</sub> |
 | **🧱 Blocks, Rails & Create Companions** | | | |
 | **Conduit Attack Range**<br><sub>`conduit_attack_range`</sub> | [Docs](Conduit-Attack-Range) | [`vpa_conduit_attack_range.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_conduit_attack_range.jar) | — |
 | **Copycat Pathfinding**<br><sub>`copycat_pathfinding`</sub> | [Docs](Copycat-Pathfinding) | [`vpa_copycat_pathfinding.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_copycat_pathfinding.jar) | **[Create](https://modrinth.com/mod/create)** 6.0+ |
+| **Create Redstone Link Rebinder**<br><sub>`create_redstone_link_rebinder`</sub> | [Docs](Create-Redstone-Link-Rebinder) | [`vpa_create_redstone_link_rebinder.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_create_redstone_link_rebinder.jar) | **[Create](https://modrinth.com/mod/create)** 6.0+ |
+| **Create Stock Link Keepalive**<br><sub>`create_stock_link_keepalive`</sub> | [Docs](Create-Stock-Link-Keepalive) | [`vpa_create_stock_link_keepalive.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_create_stock_link_keepalive.jar) | **[Create](https://modrinth.com/mod/create)** 6.0+ |
 | **Create Water Wheel Unstucker**<br><sub>`create_water_wheel_unstucker`</sub> | [Docs](Create-Water-Wheel-Unstucker) | [`vpa_create_water_wheel_unstucker.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_create_water_wheel_unstucker.jar) | **[Create](https://modrinth.com/mod/create)** 6.0+ |
 | **End Conduit**<br><sub>`end_conduit`</sub> | [Docs](End-Conduit) | [`vpa_end_conduit.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_end_conduit.jar) | — |
 | **Minecart Chunk Loading**<br><sub>`minecart_chunk_loading`</sub> | [Docs](Minecart-Chunk-Loading) | [`vpa_minecart_chunk_loading.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_minecart_chunk_loading.jar)<br><sub>+ `vpa_debug_overlay`</sub> | —<br><sub>better with: [Create](https://modrinth.com/mod/create), [Create Aeronautics](https://modrinth.com/mod/create-aeronautics)</sub> |
@@ -71,8 +74,10 @@ optional and the module degrades gracefully without it.
 | **Dispenser Bucket Guard**<br><sub>`dispenser_bucket_guard`</sub> | [Docs](Dispenser-Bucket-Guard) | [`vpa_dispenser_bucket_guard.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_dispenser_bucket_guard.jar) | — |
 | **Flying Fish**<br><sub>`flying_fish`</sub> | [Docs](Flying-Fish) | [`vpa_flying_fish.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_flying_fish.jar) | — |
 | **Free Anvil Repair**<br><sub>`free_anvil_repair`</sub> | [Docs](Free-Anvil-Repair) | [`vpa_free_anvil_repair.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_free_anvil_repair.jar) | —<br><sub>better with: [JEI](https://modrinth.com/mod/jei), [Create](https://modrinth.com/mod/create), [Quark](https://modrinth.com/mod/quark)</sub> |
+| **Glow Mushroom**<br><sub>`glow_mushroom`</sub> | [Docs](Glow-Mushroom) | [`vpa_glow_mushroom.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_glow_mushroom.jar) | — |
 | **Mo' Arrows**<br><sub>`mo_arrows`</sub> | [Docs](Mo-Arrows) | [`vpa_mo_arrows.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_mo_arrows.jar) | — |
 | **Pathfinder Quills**<br><sub>`pathfinder_quills`</sub> | [Docs](Pathfinder-Quills) | [`vpa_pathfinder_quills.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_pathfinder_quills.jar) | **[Quark](https://modrinth.com/mod/quark)** 4.1-482+ |
+| **Pocket Crafting**<br><sub>`pocket_crafting`</sub> | [Docs](Pocket-Crafting) | [`vpa_pocket_crafting.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_pocket_crafting.jar) | — |
 | **Special Gemstones**<br><sub>`special_gemstones`</sub> | [Docs](Special-Gemstones) | [`vpa_special_gemstones.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_special_gemstones.jar) | —<br><sub>better with: [Quark](https://modrinth.com/mod/quark)</sub> |
 | **Stackables**<br><sub>`stackables`</sub> | [Docs](Stackables) | [`vpa_stackables.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_stackables.jar) | —<br><sub>better with: [Tough As Nails](https://modrinth.com/mod/tough-as-nails), [Create](https://modrinth.com/mod/create)</sub> |
 | **Tipped Arrows from Potions**<br><sub>`tipped_arrows`</sub> | [Docs](Tipped-Arrows-from-Potions) | [`vpa_tipped_arrows.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_tipped_arrows.jar) | —<br><sub>better with: [JEI](https://modrinth.com/mod/jei)</sub> |
@@ -96,6 +101,7 @@ optional and the module degrades gracefully without it.
 | **🔌 Integrations & Utility** | | | |
 | **BlueMap Signs**<br><sub>`bluemap_signs`</sub> | [Docs](BlueMap-Signs) | [`vpa_bluemap_signs.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_bluemap_signs.jar) | —<br><sub>better with: [BlueMap](https://modrinth.com/plugin/bluemap)</sub> |
 | **Freecam Sub-Level Noclip**<br><sub>`freecam_sublevel_noclip`</sub> | [Docs](Freecam-Sub-Level-Noclip) | [`vpa_freecam_sublevel_noclip.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_freecam_sublevel_noclip.jar) | —<br><sub>better with: freecam, [Sable](https://modrinth.com/mod/sable)</sub> |
+| **Kill Items**<br><sub>`kill_items`</sub> | [Docs](Kill-Items) | [`vpa_kill_items.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_kill_items.jar) | — |
 | **Quark Fresh Animations**<br><sub>`quark_fresh_animations`</sub> | [Docs](Quark-Fresh-Animations) | [`vpa_quark_fresh_animations.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_quark_fresh_animations.jar) | —<br><sub>better with: [Quark](https://modrinth.com/mod/quark), entity_model_features</sub> |
 | **Texture Kill**<br><sub>`texture_kill`</sub> | [Docs](Texture-Kill) | [`vpa_texture_kill.jar`](https://github.com/GeraldHofbauerWeb/vanillaplusadditions/releases/latest/download/vpa_texture_kill.jar) | — |
 <!-- vpa:table:end -->

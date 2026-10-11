@@ -194,7 +194,6 @@ One TOML file, one section per module, every key commented in place.
 * [Module System](Module-System-Overview): how a module is built, for contributors
 * [Companion Armor](Companion-Armor-Cat-Guardian-Systems): the armour tiers shared by wolves and cats
 * [Testing](Testing-Guide): test server and client
-* [Instance Switcher](Minecraft-Instance-Switcher): the development utility
 
 ## 🔨 Development
 

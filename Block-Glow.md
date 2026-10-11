@@ -269,7 +269,8 @@ against overflow the way it appears to.
 
 ## See also
 
-* [Mob Glow](Mob-Glow-Command): the same idea for entities, but server-side and OP-gated
+* [Mob Glow](Mob-Glow-Command): the same idea for entities, run as a server command; like this one it
+  needs permission level 2
 * [Mob Spawn Overlay](Mob-Spawn-Overlay): the other client-side x-ray view in this mod
 * [Configuration Guide](Configuration-Guide): where the config file lives
 * [Module System](Module-System-Overview): enabling and disabling modules

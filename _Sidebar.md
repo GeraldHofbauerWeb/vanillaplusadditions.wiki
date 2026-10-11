@@ -89,4 +89,3 @@
 * [Module system](Module-System-Overview)
 * [Testing](Testing-Guide)
 * [Companion armour](Companion-Armor-Cat-Guardian-Systems)
-* [Instance switcher](Minecraft-Instance-Switcher)
